@@ -1,0 +1,51 @@
+html {
+    font-family: Arial;
+}
+
+main,
+header,
+footer {
+    border:
+        1px,
+        solid black;
+    margin: 0 auto;
+    width: 80vw;
+}
+
+h1 {
+    color: #14213d;
+    font-family: "Noto Sans";
+    border-bottom: 1px solid blue;
+}
+
+blockquote {
+    background-color: lightgray;
+    padding: 1rem;
+}
+
+h2 {
+    font-family: "Noto Sans";
+    color: #fca311;
+    text-align: center;
+}
+
+p {
+    margin-left: 100px;
+}
+
+body {
+    background-color: #ffffff;
+}
+
+footer {
+    background-color: #e5e5e5;
+}
+
+a {
+    color: #0075a2;
+}
+
+.img-center {
+    display: block;
+    margin: 0 auto;
+}

@@ -1,0 +1,21 @@
+.image {
+    width: 50%;
+    height: 50%;
+    display: block;
+    margin: 0 auto;
+}
+
+#title {
+    text-align: center;
+    font-weight: bolder;
+    color: red;
+}
+
+.center {
+    text-align: center;
+}
+
+#boldblue {
+    font-weight: bold;
+    color: blue;
+}
